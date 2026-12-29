@@ -1,0 +1,6 @@
+{
+  "name": "petsy — Boutique Pet Shop & Grooming Salon",
+  "description": "Warm pastel boutique pet shop and calm grooming salon with an online appointment booking system, curated care goods, and booking management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
